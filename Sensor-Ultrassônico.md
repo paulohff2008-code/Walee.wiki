@@ -2,4 +2,5 @@
 
 O sensor ultrassônico HC-SR04 funciona de forma muito parecida com o sistema de orientação dos morcegos, usando ondas sonoras para medir a distância até um objeto sem precisar tocar nele.
 <img width="480" height="212" alt="Robo Walee" src="https://github.com/user-attachments/assets/80afc837-9b89-4c0f-89a6-65b45c2b891b" />
+O sensor possui dois "olhos" na frente. Um deles funciona como um alto-falante, e o outro funciona como um microfone. Quando o seu Arduino (ou outro microcontrolador) manda um sinal rápido para o pino Trig (Trigger, que significa gatilho), o "alto-falante" emite um pulso sonoro de alta frequência. Esse som é ultrassônico, o que significa que é agudo demais para o ouvido humano escutar.
 
