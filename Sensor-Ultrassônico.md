@@ -5,5 +5,9 @@ O sensor ultrassônico HC-SR04 funciona de forma muito parecida com o sistema de
 
 ## Como o processo acontece?
 
-*O sensor possui dois "olhos" na frente. Um deles funciona como um alto-falante, e o outro funciona como um microfone. Quando o seu Arduino (ou outro microcontrolador) manda um sinal rápido para o pino Trig (Trigger, que significa gatilho), o "alto-falante" emite um pulso sonoro de alta frequência. Esse som é ultrassônico, o que significa que é agudo demais para o ouvido humano escutar.
+O sensor possui dois "olhos" na frente. Um deles funciona como um alto-falante, e o outro funciona como um microfone. Quando o seu Arduino (ou outro microcontrolador) manda um sinal rápido para o pino Trig (Trigger, que significa gatilho), o "alto-falante" emite um pulso sonoro de alta frequência. Esse som é ultrassônico, o que significa que é agudo demais para o ouvido humano escutar.
+
+Esse pulso sonoro viaja pelo ar em linha reta. Quando ele encontra um obstáculo pela frente, como uma parede ou a sua mão, o som bate nesse objeto e volta na direção do sensor, formando um eco.
+
+Assim que o pulso sonoro é enviado, o pino Echo fica em alerta. Ele permanece ativado esperando o som voltar. No exato momento em que o "microfone" do sensor capta o eco, o pino Echo desliga e informa ao seu código quanto tempo durou toda essa viagem.
 
