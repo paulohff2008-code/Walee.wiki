@@ -1,2 +1,2 @@
 # Montagem do sensor ultrassônico
-<img width="1920" height="848" alt="Robo Walee" src="https://github.com/user-attachments/assets/38b654e1-fd34-4396-808c-ce19f4c5a617" />
+<img width="480" height="212" alt="Robo Walee" src="https://github.com/user-attachments/assets/80afc837-9b89-4c0f-89a6-65b45c2b891b" />
